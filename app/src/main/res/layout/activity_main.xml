@@ -6,7 +6,8 @@
     android:layout_width="match_parent"
     android:orientation="vertical"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    tools:context=".MainActivity"
+    android:background="#FFFF">
 
 
     <LinearLayout
@@ -15,160 +16,208 @@
         android:orientation="vertical"
         android:layout_gravity="center">
         <TextView
-            android:layout_width="400dp"
+            android:layout_width="350dp"
             android:layout_height="100dp"
             android:id="@+id/in"
-            android:textAlignment="textEnd"/>
+            android:textAlignment="textEnd"
+            android:textSize="30dp"
+            android:textColor="#800020"/>
         <TextView
-            android:layout_width="400dp"
+            android:layout_width="350dp"
             android:layout_height="80dp"
             android:id="@+id/out"
-            android:textAlignment="textEnd"/>
+            android:textAlignment="textEnd"
+            android:textSize="30dp"
+            android:textColor="#800020"/>
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginBottom="10dp"
-            android:layout_marginTop="40dp">
+            android:layout_marginTop="40dp"
+            android:layout_gravity="center">
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="C"
                 android:onClick="getvalue"
                 android:id="@+id/C"
-                />
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="AC"
                 android:onClick="getvalue"
-                android:id="@+id/AC"/>
+                android:id="@+id/AC"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="%"
                 android:onClick="getvalue"
-                android:id="@+id/mod"/>
+                android:id="@+id/mod"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="00"
                 android:onClick="getvalue"
-                android:id="@+id/doublezero"/>
+                android:id="@+id/doublezero"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
         </LinearLayout>
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="10dp">
+            android:layout_marginBottom="10dp"
+            android:layout_gravity="center">
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:onClick="getvalue"
                 android:text="7"
-                android:id="@+id/btn7"/>
+                android:id="@+id/btn7"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:onClick="getvalue"
                 android:text="8"
-                android:id="@+id/btn8"/>
+                android:id="@+id/btn8"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:onClick="getvalue"
                 android:text="9"
-                android:id="@+id/btn9"/>
+                android:id="@+id/btn9"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:onClick="getvalue"
                 android:text="*"
-                android:id="@+id/mul"/>
+                android:id="@+id/mul"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
         </LinearLayout>
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="10dp">
+            android:layout_marginBottom="10dp"
+            android:layout_gravity="center">
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="4"
                 android:onClick="getvalue"
-                android:id="@+id/btn4"/>
+                android:id="@+id/btn4"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="5"
                 android:onClick="getvalue"
-                android:id="@+id/btn5"/>
+                android:id="@+id/btn5"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="6"
                 android:onClick="getvalue"
-                android:id="@+id/btn6"/>
+                android:id="@+id/btn6"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="-"
                 android:onClick="getvalue"
-                android:id="@+id/sub"/>
+                android:id="@+id/sub"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
         </LinearLayout>
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="10dp">
+            android:layout_marginBottom="10dp"
+            android:layout_gravity="center">
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="1"
                 android:onClick="getvalue"
-                android:id="@+id/btn1"/>
+                android:id="@+id/btn1"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="2"
                 android:onClick="getvalue"
-                android:id="@+id/btn2"/>
+                android:id="@+id/btn2"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="3"
                 android:onClick="getvalue"
-                android:id="@+id/btn3"/>
+                android:id="@+id/btn3"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="+"
                 android:onClick="getvalue"
-                android:id="@+id/add"/>
+                android:id="@+id/add"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
         </LinearLayout>
         <LinearLayout
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content">
+            android:layout_height="wrap_content"
+            android:layout_gravity="center">
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="/"
                 android:onClick="getvalue"
-                android:id="@+id/div"/>
+                android:id="@+id/div"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="."
                 android:onClick="getvalue"
-                android:id="@+id/dot"/>
+                android:id="@+id/dot"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="0"
                 android:onClick="getvalue"
-                android:id="@+id/zero"/>
+                android:id="@+id/zero"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
             <Button
-                android:layout_width="100dp"
+                android:layout_width="90dp"
                 android:layout_height="90dp"
                 android:text="="
                 android:onClick="getvalue"
-                android:id="@+id/equal"/>
+                android:id="@+id/equal"
+                android:backgroundTint="#800020"
+                android:textColor="#FFFF"/>
         </LinearLayout>
     </LinearLayout>
 
